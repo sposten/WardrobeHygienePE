@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11.5px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .xs { font-size: 9.5px; fill: #64748b; }
+      .hdr { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+
+  </defs>
+  <rect width="800" height="420" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+<text x="28" y="32" class="title">Tailoring Feasibility &amp; ROI Map (Typical U.S. Pricing)</text>
+  <text x="28" y="51" class="sm">Rule of thumb: buy for the shoulders and rise in the store, then use low-cost alterations to make affordable clothes look custom.</text>
+  <rect x="28" y="68" width="244" height="292" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="28" y="68" width="244" height="46" rx="8" fill="#f0fdf4"/>
+  <rect x="28" y="106" width="244" height="8" fill="#f0fdf4"/>
+  <line x1="28" y1="114" x2="272" y2="114" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="40" y="88" font-size="11" font-weight="700" fill="#166534">GREEN: HIGH ROI ($12-$35)</text>
+  <text x="40" y="105" font-size="9.5" fill="#475569">Fast, low-risk fixes that transform fit</text>
+  <text x="40" y="138" font-size="10.2" font-weight="600" fill="#0f172a">Hem pants / jeans / skirt</text>
+  <text x="40" y="152" font-size="9.5" font-weight="700" fill="#16a34a">$12-$22</text>
+  <rect x="32" y="162" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="40" y="176" font-size="10.2" font-weight="600" fill="#0f172a">Take in or let out waist</text>
+  <text x="40" y="190" font-size="9.5" font-weight="700" fill="#16a34a">$18-$30</text>
+  <text x="40" y="214" font-size="10.2" font-weight="600" fill="#0f172a">Taper trouser legs</text>
+  <text x="40" y="228" font-size="9.5" font-weight="700" fill="#16a34a">$20-$35</text>
+  <rect x="32" y="238" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="40" y="252" font-size="10.2" font-weight="600" fill="#0f172a">Dart / slim shirt torso</text>
+  <text x="40" y="266" font-size="9.5" font-weight="700" fill="#16a34a">$18-$28</text>
+  <text x="40" y="290" font-size="10.2" font-weight="600" fill="#0f172a">Shorten plain shirt sleeves</text>
+  <text x="40" y="304" font-size="9.5" font-weight="700" fill="#16a34a">$18-$30</text>
+  <rect x="32" y="314" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="40" y="328" font-size="10.2" font-weight="600" fill="#0f172a">Replace buttons / fix hem</text>
+  <text x="40" y="342" font-size="9.5" font-weight="700" fill="#16a34a">$8-$18</text>
+  <rect x="278" y="68" width="244" height="292" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="278" y="68" width="244" height="46" rx="8" fill="#fffbeb"/>
+  <rect x="278" y="106" width="244" height="8" fill="#fffbeb"/>
+  <line x1="278" y1="114" x2="522" y2="114" stroke="#d97706" stroke-width="1.6"/>
+  <text x="290" y="88" font-size="11" font-weight="700" fill="#92400e">AMBER: ASK FIRST ($35-$75)</text>
+  <text x="290" y="105" font-size="9.5" fill="#475569">Worth it mainly on quality wool/outerwear</text>
+  <text x="290" y="138" font-size="10.2" font-weight="600" fill="#0f172a">Shorten blazer sleeves</text>
+  <text x="290" y="152" font-size="9.5" font-weight="700" fill="#d97706">$35-$60</text>
+  <rect x="282" y="162" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="290" y="176" font-size="10.2" font-weight="600" fill="#0f172a">Take in blazer sides</text>
+  <text x="290" y="190" font-size="9.5" font-weight="700" fill="#d97706">$40-$65</text>
+  <text x="290" y="214" font-size="10.2" font-weight="600" fill="#0f172a">Taper jacket sleeves</text>
+  <text x="290" y="228" font-size="9.5" font-weight="700" fill="#d97706">$35-$55</text>
+  <rect x="282" y="238" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="290" y="252" font-size="10.2" font-weight="600" fill="#0f172a">Add/adjust dress darts</text>
+  <text x="290" y="266" font-size="9.5" font-weight="700" fill="#d97706">$30-$55</text>
+  <text x="290" y="290" font-size="10.2" font-weight="600" fill="#0f172a">Replace heavy coat zipper</text>
+  <text x="290" y="304" font-size="9.5" font-weight="700" fill="#d97706">$35-$65</text>
+  <rect x="282" y="314" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="290" y="328" font-size="10.2" font-weight="600" fill="#0f172a">Let out seams (if fabric left)</text>
+  <text x="290" y="342" font-size="9.5" font-weight="700" fill="#d97706">$25-$50</text>
+  <rect x="528" y="68" width="244" height="292" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="528" y="68" width="244" height="46" rx="8" fill="#fef2f2"/>
+  <rect x="528" y="106" width="244" height="8" fill="#fef2f2"/>
+  <line x1="528" y1="114" x2="772" y2="114" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="540" y="88" font-size="11" font-weight="700" fill="#991b1b">RED: WALK AWAY ($80+)</text>
+  <text x="540" y="105" font-size="9.5" fill="#475569">Structural surgery — pick another size/cut</text>
+  <text x="540" y="138" font-size="10.2" font-weight="600" fill="#0f172a">Rebuild jacket shoulders</text>
+  <text x="540" y="152" font-size="9.5" font-weight="700" fill="#dc2626">$90-$180+</text>
+  <rect x="532" y="162" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="540" y="176" font-size="10.2" font-weight="600" fill="#0f172a">Shorten blazer body &gt;1 in</text>
+  <text x="540" y="190" font-size="9.5" font-weight="700" fill="#dc2626">Ruins pockets</text>
+  <text x="540" y="214" font-size="10.2" font-weight="600" fill="#0f172a">Alter trouser rise / crotch</text>
+  <text x="540" y="228" font-size="9.5" font-weight="700" fill="#dc2626">Rarely sits right</text>
+  <rect x="532" y="238" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="540" y="252" font-size="10.2" font-weight="600" fill="#0f172a">Expand tight chest / arms</text>
+  <text x="540" y="266" font-size="9.5" font-weight="700" fill="#dc2626">No seam fabric</text>
+  <text x="540" y="290" font-size="10.2" font-weight="600" fill="#0f172a">Resize &gt;2 full sizes down</text>
+  <text x="540" y="304" font-size="9.5" font-weight="700" fill="#dc2626">Distorts cut</text>
+  <rect x="532" y="314" width="236" height="34" rx="3" fill="#f8fafc"/>
+  <text x="540" y="328" font-size="10.2" font-weight="600" fill="#0f172a">Move functional cuff holes</text>
+  <text x="540" y="342" font-size="9.5" font-weight="700" fill="#dc2626">Expensive/risky</text>
+  <rect x="28" y="374" width="744" height="30" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="400" y="393" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1e40af">Budget tip: A $20 thrift shirt + $20 torso taper often fits cleaner than a $120 off-the-rack shirt.</text>
+</svg>

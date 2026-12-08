@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="445" viewBox="0 0 820 445" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11.5px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .xs { font-size: 9.5px; fill: #64748b; }
+      .hdr { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+
+  </defs>
+  <rect width="820" height="445" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+<text x="28" y="32" class="title">The 18-Piece Capsule Color Matrix (Jordan's Reset)</text>
+  <text x="28" y="51" class="sm">70-80% cool/warm neutral anchors + 20-30% muted olive &amp; blue accents turn 18 pieces into 264 verified outfits.</text>
+  <rect x="28" y="70" width="516" height="80" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="88" font-size="10.5" font-weight="700" fill="#2563eb">7 TOPS</text>
+  <rect x="40" y="97" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="50" cy="107" r="5.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="60" y="110.5" font-size="9.2" font-weight="600" fill="#0f172a">T1 White Tee</text>
+  <rect x="164" y="97" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="174" cy="107" r="5.5" fill="#d1d5db" stroke="#6b7280" stroke-width="1.2"/>
+  <text x="184" y="110.5" font-size="9.2" font-weight="600" fill="#0f172a">T2 Gray Tee</text>
+  <rect x="288" y="97" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="298" cy="107" r="5.5" fill="#bfdbfe" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="308" y="110.5" font-size="9.2" font-weight="600" fill="#0f172a">T3 Lt Blue OCBD</text>
+  <rect x="412" y="97" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="422" cy="107" r="5.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="432" y="110.5" font-size="9.2" font-weight="600" fill="#0f172a">T4 Black Knit</text>
+  <rect x="40" y="121" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="50" cy="131" r="5.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="60" y="134.5" font-size="9.2" font-weight="600" fill="#0f172a">T5 White Poplin</text>
+  <rect x="164" y="121" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="174" cy="131" r="5.5" fill="#3f6212" stroke="#365314" stroke-width="1.2"/>
+  <text x="184" y="134.5" font-size="9.2" font-weight="600" fill="#0f172a">T6 Olive Polo</text>
+  <rect x="288" y="121" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="298" cy="131" r="5.5" fill="#60a5fa" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="308" y="134.5" font-size="9.2" font-weight="600" fill="#0f172a">T7 Chambray</text>
+  <rect x="28" y="162" width="516" height="80" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="180" font-size="10.5" font-weight="700" fill="#2563eb">4 BOTTOMS</text>
+  <rect x="40" y="189" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="50" cy="199" r="5.5" fill="#1e3a5f" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="60" y="202.5" font-size="9.2" font-weight="600" fill="#0f172a">B1 Dark Jeans</text>
+  <rect x="164" y="189" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="174" cy="199" r="5.5" fill="#172554" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="184" y="202.5" font-size="9.2" font-weight="600" fill="#0f172a">B2 Navy Chinos</text>
+  <rect x="288" y="189" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="298" cy="199" r="5.5" fill="#475569" stroke="#334155" stroke-width="1.2"/>
+  <text x="308" y="202.5" font-size="9.2" font-weight="600" fill="#0f172a">B3 Charcoal Wool</text>
+  <rect x="412" y="189" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="422" cy="199" r="5.5" fill="#d6d3d1" stroke="#78716c" stroke-width="1.2"/>
+  <text x="432" y="202.5" font-size="9.2" font-weight="600" fill="#0f172a">B4 Stone Bottom</text>
+  <rect x="28" y="254" width="516" height="80" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="272" font-size="10.5" font-weight="700" fill="#2563eb">4 LAYERS</text>
+  <rect x="40" y="281" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="50" cy="291" r="5.5" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2"/>
+  <text x="60" y="294.5" font-size="9.2" font-weight="600" fill="#0f172a">L1 Oatmeal Knit</text>
+  <rect x="164" y="281" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="174" cy="291" r="5.5" fill="#4d7c0f" stroke="#365314" stroke-width="1.2"/>
+  <text x="184" y="294.5" font-size="9.2" font-weight="600" fill="#0f172a">L2 Chore Jacket</text>
+  <rect x="288" y="281" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="298" cy="291" r="5.5" fill="#1e3a8a" stroke="#172554" stroke-width="1.2"/>
+  <text x="308" y="294.5" font-size="9.2" font-weight="600" fill="#0f172a">L3 Navy Blazer</text>
+  <rect x="412" y="281" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="422" cy="291" r="5.5" fill="#365314" stroke="#1a2e05" stroke-width="1.2"/>
+  <text x="432" y="294.5" font-size="9.2" font-weight="600" fill="#0f172a">L4 Rain Shell</text>
+  <rect x="28" y="346" width="516" height="80" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="364" font-size="10.5" font-weight="700" fill="#2563eb">3 FOOTWEAR</text>
+  <rect x="40" y="373" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="50" cy="383" r="5.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="60" y="386.5" font-size="9.2" font-weight="600" fill="#0f172a">F1 White Sneaker</text>
+  <rect x="164" y="373" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="174" cy="383" r="5.5" fill="#5c3a21" stroke="#451a03" stroke-width="1.2"/>
+  <text x="184" y="386.5" font-size="9.2" font-weight="600" fill="#0f172a">F2 Brown Derby</text>
+  <rect x="288" y="373" width="118" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <circle cx="298" cy="383" r="5.5" fill="#0f172a" stroke="#020617" stroke-width="1.2"/>
+  <text x="308" y="386.5" font-size="9.2" font-weight="600" fill="#0f172a">F3 Black Boots</text>
+  <rect x="566" y="70" width="226" height="356" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="679" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Combinatorial Payoff</text>
+  <rect x="580" y="114" width="198" height="52" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="679" y="135" text-anchor="middle" font-size="10.2" font-weight="700" fill="#0f172a">7 Tops x 4 Bottoms x 3 Shoes</text>
+  <text x="679" y="153" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">84 raw base combinations</text>
+  <rect x="580" y="182" width="198" height="52" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="679" y="203" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e40af">Filter by Formality &amp; Color</text>
+  <text x="679" y="221" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">71 valid unlayered outfits</text>
+  <rect x="580" y="250" width="198" height="52" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.4"/>
+  <text x="679" y="271" text-anchor="middle" font-size="10.2" font-weight="700" fill="#115e59">Add 4 Interchangeable Layers</text>
+  <text x="679" y="289" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">+ 193 valid layered outfits</text>
+  <rect x="580" y="320" width="198" height="52" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="679" y="341" text-anchor="middle" font-size="10.2" font-weight="700" fill="#166534">TOTAL VERIFIED OUTFITS</text>
+  <text x="679" y="359" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">264 ready-to-wear looks</text>
+  <line x1="679" y1="168" x2="679" y2="180" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+  <line x1="679" y1="236" x2="679" y2="248" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+  <line x1="679" y1="304" x2="679" y2="316" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+  <text x="679" y="396" text-anchor="middle" class="xs">Verified by code/capsule_calculator.py</text>
+  <text x="679" y="411" text-anchor="middle" class="xs">(Excludes socks, underwear &amp; gym wear)</text>
+</svg>
