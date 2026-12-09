@@ -346,7 +346,7 @@ The Centers for Disease Control and Prevention (CDC) protocol is crystal clear:
 1. Wet hands with clean running water (warm or cold—temperature matters far less than thoroughness) and apply soap.
 2. Lather and scrub for **at least 20 seconds**—explicitly hitting the **four most-missed spots**: backs of your hands, between every finger, around your thumbs, and under your fingernails.
 3. Rinse thoroughly and dry with a clean towel or air dryer (wet hands transfer microbes far more easily than dry hands).
-4. **No sink available?** Use an alcohol-based hand sanitizer containing **at least $\ge 60\%$ alcohol**, rubbing all surfaces until completely dry. Note the CDC caveat: sanitizer does *not* remove visible grease, heavy dirt, or certain hardy pathogens like norovirus—wash with soap and water whenever a sink is available, especially before eating and after using the restroom.
+4. **No sink available?** Use an alcohol-based hand sanitizer containing **at least 60% alcohol**, rubbing all surfaces until completely dry. Note the CDC caveat: sanitizer does *not* remove visible grease, heavy dirt, or certain hardy pathogens like norovirus—wash with soap and water whenever a sink is available, especially before eating and after using the restroom.
 
 #### Clean Nails Without Overcomplicating It
 
@@ -940,7 +940,7 @@ TOTAL VALID OUTFITS:           264
 Look closely at those verified numbers:
 
 1. **Zero closet paralysis:** 18 pieces produce **71 valid unlayered outfits** and **193 valid layered outfits** (**264 total verified combinations**)—filtering out awkward formality mismatches (like basic tees paired with charcoal dress trousers) and muddy color clashes (like near-identical navy-on-navy or olive-on-olive).
-2. **Every real-world scenario covered:** Jordan can grab a complete, sharp look for WFH, hybrid office, a high-stakes presentation, dinner out, or a pouring commute in under 60 seconds—without owning a single single-purpose orphan item.
+2. **Every real-world scenario covered:** Jordan can grab a complete, sharp look for WFH, hybrid office, a high-stakes presentation, dinner out, or a pouring commute in under 60 seconds—without owning one single-purpose orphan item.
 3. **Extraordinary capital efficiency:** Across Year 1 alone, Jordan's \$305 wardrobe-and-tailoring spend (covering 8 new/thrifted items plus 4 tailored owned pieces) averages **\$0.35 per wear** across 860 projected garment wears—and drops under **\$0.18 per wear** in Year 2.
 
 | Scenario | Top | Bottom | Layer | Footwear | Formality Band |
